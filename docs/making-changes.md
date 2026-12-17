@@ -12,7 +12,8 @@ get it approved, merge. Group small edits into one pull request: every merge cos
   branch for this commit and start a pull request** → **Propose changes** → **Create pull request**.
 
 To see a change on your computer first, run `npm run dry-run` in this folder. It checks the site and
-opens it in your browser.
+opens it in your browser. The same checks run on every pull request; if one fails, the Netlify bot's
+comment links to the log, which says what to fix.
 
 ## Where things live
 

@@ -19,6 +19,7 @@ Open items for the website. Tick them off in the pull request that finishes them
 ## Done
 - [x] GitHub organization, protected `main`, Dependabot and secret scanning
 - [x] Netlify site, deploy previews, security headers
+- [x] Build checks: inline code, Law Society words, disclaimer, alt text, links, contact form
 - [x] Contact form with email notifications
 - [x] Calendly booking link on the site
 - [x] Removed the unconfirmed "500+" claim and the unused analytics from the privacy policy

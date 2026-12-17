@@ -27,8 +27,12 @@ in plain language.
   lives, update `README.md`, `docs/` and this file in the same PR.
 - **Running to-do list**: `docs/todo.md`. Add open items as they come up and tick them off in the PR
   that finishes them. It is public: no private details, just what's left to do.
-- **Check before opening a PR**: ask the person to run `npm run dry-run` (type-checks, builds, checks for
-  inline code the CSP would block, then opens the site), and to look at the deploy preview. Do not run build, dev or preview commands yourself unless told to.
+- **Check before opening a PR**: ask the person to run `npm run dry-run` (builds with all site
+  checks, then opens the site), and to look at the deploy preview. Do not run build, dev or preview commands yourself unless told to.
+- **Site checks** (`scripts/check-dist.mjs`) run at the end of every build, including Netlify's, so a
+  failing check blocks the PR. They catch inline code, Law Society red-flag words, a missing disclaimer,
+  images without alt text, broken internal links and a broken contact form. Fix the content; don't
+  loosen a check unless the firm confirms (for example, a Law Society certified specialist).
 - **Security headers**: the Content-Security-Policy in `netlify.toml` only allows the site's own files.
   Adding analytics, an embed (Calendly widget, map) or an outside font means adding its domain there.
 - **Never commit secrets.** The repo is public. No passwords, API keys, tokens or `.env` files.

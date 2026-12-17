@@ -13,9 +13,16 @@ npm install \
 npm run dry-run
 ```
 
-`npm run dry-run` builds the site (running `astro check` first, so type or schema errors fail), checks that
-no page has inline scripts or styles the security policy would block, then opens the built site in
-your browser. Netlify runs only `npm run build`.
+`npm run build` is what Netlify runs: `astro check` (type and schema errors), the Astro build, then
+`scripts/check-dist.mjs`. `npm run dry-run` does the same, then opens the built site in your browser.
+
+The site check fails the build, and so blocks the PR, on:
+- inline scripts or styles (the CSP would block them)
+- Law Society red-flag words such as "specialist", "expert" or "guarantee"
+- a page without the "General information only, not legal advice." disclaimer
+- images without alt text
+- internal links to pages or files that don't exist
+- a contact form missing its Netlify attribute, honeypot or "does not make me a client" checkbox
 
 ## Layout
 
@@ -29,7 +36,7 @@ src/
   pages/                 index, team, practice-areas/[slug], privacy, 404, robots.txt
   scripts/home.ts        home page motion, menu, panels, contact form
   styles/                home.css, inner.css (ported from the mockups)
-scripts/check-dist.mjs   dry-run check for inline code
+scripts/check-dist.mjs   site checks run after every build
 design/mockups/          approved static mockups (reference only, not built)
 ```
 
