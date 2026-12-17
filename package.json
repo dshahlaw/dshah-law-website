@@ -9,9 +9,9 @@
   "scripts": {
     "dev": "astro dev",
     "check": "astro check",
-    "build": "astro check && astro build",
+    "build": "astro check && astro build && node scripts/check-dist.mjs",
     "preview": "astro preview",
-    "dry-run": "npm run build && node scripts/check-dist.mjs && astro preview --open"
+    "dry-run": "npm run build && astro preview --open"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
