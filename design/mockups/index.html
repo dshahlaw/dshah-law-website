@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en-CA"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D Shah Law</title>
+<meta name="claude:search" content="Website for D Shah Law, a law office in Scarborough, Toronto. Five full-screen sections alternate dark ink blue and warm stone, with smooth scrolling and rolling headlines: welcome, lawyers, practice areas as four expanding panels, common questions, and a contact screen with a booking button and message form. Law firm homepage, lawyer website.">
+<meta name="description" content="D Shah Law in Scarborough, Toronto. Business, franchise and real estate law, plus notary, wills and powers of attorney. Book a free consultation.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&display=swap">
+<style>
+/* VOICE calm, spacious; IDEA walking down to the lake at the Bluffs, one screen at a time
+   PICTURE tonal cliff layers behind big rolling type
+   COLOUR ink blue #102a43, stone #ece8e1, sky blue; TYPE Hanken Grotesk
+   LAYOUT five full screens, dark and light in turn */
+:root{color-scheme:light;--lake:#102a43;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-snap-type:y proximity}
+body{margin:0;background:#ece8e1;color:var(--lake);font:400 17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2{font-weight:500;letter-spacing:-.03em;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(36px,5.2vw,72px);max-width:16ch}
+h3{font-size:22px;font-weight:500;line-height:1.25}
+a{color:inherit;text-underline-offset:4px}
+section{position:relative;min-height:100vh;min-height:100svh;scroll-snap-align:start;display:grid;align-items:center;padding:120px max(7vw,20px) 72px;overflow:hidden}
+.dark{background:var(--lake);color:#fff;--line:#2c4762;--mute:#bccbda;--acc:#8ec5ff}
+.light{background:#ece8e1;color:var(--lake);--line:#cfc8bc;--mute:#4f5d6b;--acc:#2a6db0}
+.in{width:100%;max-width:1240px;margin:auto;position:relative}
+.mute{color:var(--mute)}
+.bg{position:absolute;left:0;bottom:0;width:100%;height:40%}
+:focus-visible{outline:3px solid #8ec5ff;outline-offset:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 32px;border-radius:99px;border:1px solid #2a6db0;background:#2a6db0;color:#fff;font:600 17px "Hanken Grotesk",system-ui,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background .25s,color .25s}
+.btn:hover{background:#1f5a94;border-color:#1f5a94}
+.btn.ghost{background:none;border-color:currentColor;color:inherit}.btn.ghost:hover{background:#fff;color:var(--lake);border-color:#fff}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em}
+.w>span{display:inline-block;transform:translateY(115%);transition:transform 1s var(--ease);transition-delay:calc(var(--i)*70ms)}
+.go .w>span{transform:none}
+.roll .fade{opacity:0;transform:translateY(24px);transition:opacity .8s .25s,transform .9s .25s var(--ease)}
+.roll.go .fade{opacity:1;transform:none}
+@media(max-width:700px){section{padding:104px 20px 64px}.bg{height:26%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;scroll-snap-type:none}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{position:fixed;z-index:5;inset:0 0 auto;display:flex;align-items:center;gap:10px;padding:18px max(7vw,20px);background:var(--lake);color:#fff;transition:background .4s,color .4s}
+header.lt{background:#ece8e1;color:var(--lake)}
+header b{font-size:22px;font-weight:600;letter-spacing:-.02em;margin-right:auto;white-space:nowrap}
+header b a{text-decoration:none}
+.pill{min-height:46px;display:inline-flex;align-items:center;padding:0 20px;border:1px solid currentColor;border-radius:99px;background:none;color:inherit;font:500 15px "Hanken Grotesk",system-ui,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+.pill:hover{background:#2a6db0;border-color:#2a6db0;color:#fff}
+.burger{width:46px;padding:0;flex-direction:column;justify-content:center;gap:5px}.burger span{display:block;width:18px;height:2px;border-radius:2px;background:currentColor}
+.pill.fill{background:#2a6db0;border-color:#2a6db0;color:#fff}.pill.fill:hover{background:#1f5a94;border-color:#1f5a94}
+.dots{position:fixed;z-index:4;right:18px;top:50%;transform:translateY(-50%);display:grid;color:#fff}
+.dots.lt{color:var(--lake)}
+.dots a{width:32px;height:32px;display:grid;place-items:center}
+.dots a::before{content:"";width:8px;height:8px;border-radius:9px;background:currentColor;opacity:.4;transition:.3s}
+.dots a[aria-current]::before{height:26px;opacity:1}
+#menu{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;margin:0;padding:20px max(7vw,20px);background:#2a6db0;color:#fff;overflow:auto}
+dialog::backdrop{background:rgb(8 20 34/.6)}
+#menu[open]{animation:drop .6s var(--ease)}
+@keyframes drop{from{transform:translateY(-100%)}}
+#menu .pill{margin-left:auto;display:flex}
+#menu .pill:hover{background:#fff;color:#2a6db0;border-color:#fff}
+#menu li a{display:block;padding:8px 0;font-size:clamp(34px,7vw,64px);font-weight:500;letter-spacing:-.03em;line-height:1.15;text-decoration:none}
+#menu li a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.toast{position:fixed;z-index:9;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#fff;color:var(--lake);padding:12px 20px;border-radius:12px;box-shadow:0 6px 24px rgb(0 0 0/.25);transition:.3s;max-width:calc(100% - 32px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:700px){.dots{display:none}header{padding-inline:20px}header b{font-size:20px}.pill{padding:0 16px}.burger{padding:0}}
+</style>
+<header><b><a href="#home">D Shah Law</a></b><a class="pill fill" href="#contact">Get in touch</a><button class="pill burger" id="open" type="button" aria-haspopup="dialog" aria-label="Open menu"><span></span><span></span><span></span></button></header>
+<nav class="dots" aria-label="Sections"><a href="#home" aria-label="Home"></a><a href="#lawyers" aria-label="Lawyers"></a><a href="#services" aria-label="Practice areas"></a><a href="#faq" aria-label="Questions"></a><a href="#contact" aria-label="Contact"></a></nav>
+<dialog id="menu" aria-label="Menu"><button class="pill" id="close" type="button">Close</button><ul><li><a href="#home">Home</a></li><li><a href="team.html">Our lawyers</a></li><li><a href="#services">Practice areas</a></li><li><a href="#faq">Questions</a></li><li><a href="#contact">Contact</a></li></ul></dialog>
+<div class="toast" id="toast" role="status"></div>
+<style>
+h1{font-size:clamp(40px,9vw,116px);line-height:1.16}
+.tick{display:block;height:1.16em;overflow:hidden;color:#8ec5ff}
+.tick>span{display:block;transition:transform .6s var(--ease)}
+.tick i{display:block;font-style:normal;height:1.16em;white-space:nowrap}
+.sub{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,26em);margin-top:clamp(28px,5vh,60px)}
+.sub>div{grid-column:2}.sub strong{display:block;font-size:21px;font-weight:500;line-height:1.35;margin-bottom:10px}.sub p{margin-bottom:28px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:700px){.sub>div{grid-column:1/-1}#home{align-items:start;padding-top:20vh}}
+</style>
+<main>
+<section class="dark" id="home">
+<svg class="bg" viewBox="0 0 1200 500" preserveAspectRatio="none" aria-hidden="true"><path fill="#15324f" d="M0 330Q300 250 600 300T1200 350V500H0Z"/><path fill="#1b3d5e" d="M0 130Q110 95 220 125Q330 120 420 190L520 225Q610 290 700 340Q800 400 960 430H0Z"/><path fill="#163552" d="M120 110L190 270 170 430H260L240 255ZM330 130L400 290 380 430H470L440 275ZM520 225L580 330 570 430H640L620 325Z"/><path fill="#0b1f33" d="M0 428H1200V500H0Z"/></svg>
+<div class="in"><h1><span class="vh">Legal help for you</span><span aria-hidden="true"><span data-roll>Legal help for</span><span class="tick"><span id="tick"><i>business owners</i><i>franchise owners</i><i>home buyers</i><i>you</i></span></span></span></h1>
+<div class="sub fade"><div><strong>Your home. Your business. Your biggest deals, handled with care.</strong><p class="mute">We've helped 500+ home and business owners across Ontario buy, sell and move forward.</p><a class="btn" href="#services">See how we can help</a></div></div></div>
+</section>
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,7vw,110px);align-items:center}
+.row{border-top:1px solid var(--line);padding:24px 0}.row p{margin-top:6px;max-width:48ch}
+.role{color:var(--acc);font-weight:600}
+.more{margin-top:28px}
+.more a{display:inline-flex;align-items:center;gap:10px;min-height:48px;font-weight:600;text-decoration:none;border-bottom:2px solid var(--acc)}
+.more a:hover{color:var(--acc)}
+@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr);gap:32px}}
+</style>
+<section class="light" id="lawyers">
+<svg class="bg" viewBox="0 0 1200 500" preserveAspectRatio="none" aria-hidden="true"><path fill="#e2dcd1" d="M1200 170Q1080 140 980 180L880 210Q760 270 660 350Q540 440 380 500H1200Z"/></svg>
+<div class="in two"><h2 data-roll>In your corner, start to finish.</h2>
+<div class="fade"><div class="row"><h3>Dhananjay Shah</h3><p class="role">Founding lawyer</p><p class="mute">Dhananjay has over 35 years of legal experience, with deep roots in real estate law.</p></div>
+<div class="row"><h3>Archit Dubey</h3><p class="role">Associate lawyer</p><p class="mute">Archit is a McGill-trained corporate lawyer handling M&amp;A, franchise and commercial contract work.</p></div>
+<p class="more"><a href="team.html">Meet your lawyers <span aria-hidden="true">→</span></a></p></div></div>
+</section>
+<style>
+.pan{display:flex;gap:12px;height:clamp(320px,52vh,460px);margin-top:clamp(28px,5vh,56px)}
+.pan a{flex:1;position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;padding:clamp(18px,2.4vw,30px);border-radius:18px;background:#1b3d5e;color:#fff;text-decoration:none;overflow:hidden;transition:flex .7s var(--ease),background .5s}
+.pan a.on{flex:2.6;background:#2a6db0}
+.pan b{font-size:clamp(22px,2.4vw,32px);font-weight:500;letter-spacing:-.02em;line-height:1.1}
+.pan span{max-width:30ch;max-height:0;color:#dbe8f5;opacity:0;transform:translateY(12px);transition:opacity .4s,transform .5s var(--ease)}
+.pan a.on span{max-height:8em;opacity:1;transform:none;transition-delay:.25s}
+.pan i{position:absolute;top:clamp(18px,2.4vw,28px);right:clamp(18px,2.4vw,28px);width:48px;height:48px;border-radius:50%;border:1px solid rgb(255 255 255/.4);display:grid;place-items:center;font-style:normal;font-size:20px;transition:background .4s,color .4s,transform .5s var(--ease)}
+.pan a.on i{background:#fff;color:#2a6db0;border-color:#fff;transform:rotate(-45deg)}
+@media(max-width:800px){.pan{flex-direction:column;height:auto}.pan a{min-height:0;padding:20px 64px 20px 20px}.pan a.on{flex:1}.pan span{max-height:none;opacity:1;transform:none}.pan i{top:50%;margin-top:-22px;width:44px;height:44px;right:16px}}
+</style>
+<section class="dark" id="services"><div class="in"><h2 data-roll>How we can help</h2><nav class="pan fade" aria-label="Practice areas">
+<a class="on" href="business-law.html"><i aria-hidden="true">→</i><b>Business law</b><span>Incorporations, shareholder agreements, and buying or selling a business.</span></a>
+<a href="franchise-law.html"><i aria-hidden="true">→</i><b>Franchise law</b><span>Buying, selling or opening a franchise, from disclosure to closing.</span></a>
+<a href="real-estate.html"><i aria-hidden="true">→</i><b>Real estate</b><span>Homes and commercial property, from offer to keys.</span></a>
+<a href="other-services.html"><i aria-hidden="true">→</i><b>Other services</b><span>Notary, wills and powers of attorney.</span></a>
+</nav></div></section>
+<style>
+.faq{margin-top:clamp(24px,4vh,48px);max-width:900px}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;padding:18px 0;font-size:19px;font-weight:500}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;line-height:1;color:var(--acc);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding-bottom:20px;max-width:68ch}
+</style>
+<section class="light" id="faq"><div class="in"><h2 data-roll>Questions we often hear</h2><div class="faq fade">
+<details open><summary>What should I bring to a first meeting?</summary><p class="mute">Government photo ID, any contracts or documents, and a short list of key dates.</p></details>
+<details><summary>When should I call a lawyer about buying a home?</summary><p class="mute">Before you sign the offer, if you can. We can review it before it becomes binding.</p></details>
+<details><summary>I'm buying a franchise. When should I involve a lawyer?</summary><p class="mute">Before you sign anything or pay a deposit. We review the disclosure document and franchise agreement with you.</p></details>
+<details><summary>What if the business I'm buying comes with a lease or property?</summary><p class="mute">Treating a business purchase like a simple real estate closing is a dangerous mistake. A lease that doesn't transfer, or title that doesn't match the deal, can leave you owning a business with nowhere to run it. Our firm handles both the business and the real estate under one roof, so the purchase agreement, the lease or title, and the closing all line up. You get one team and one timeline, with nothing lost between two firms.</p></details>
+<details><summary>Can you help me sell my business or franchise?</summary><p class="mute">Yes. We act for sellers as well as buyers, from the first offer to closing.</p></details>
+</div></div></section>
+<style>
+#contact{align-items:stretch}#contact .in{display:flex;flex-direction:column;gap:56px}
+#contact h2{font-size:clamp(40px,7vw,96px);max-width:13ch}
+.talk{margin-block:auto}.talk p{margin-top:20px;max-width:40ch;font-size:19px}
+.acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.foot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-top:1px solid var(--line);padding-top:26px}
+.foot a{overflow-wrap:anywhere}
+@media(max-width:700px){.foot{grid-template-columns:minmax(0,1fr)}.acts .btn{width:100%}}
+</style>
+<section class="dark" id="contact">
+<svg class="bg" viewBox="0 0 1200 500" preserveAspectRatio="none" aria-hidden="true"><path fill="#15324f" d="M1200 90Q1090 70 1000 115L900 140Q800 210 720 290Q620 380 470 440L300 500H1200Z"/><path fill="#1b3d5e" d="M1200 240Q1090 250 1010 310Q900 400 760 450L600 500H1200Z"/></svg>
+<div class="in"><div class="talk"><h2 data-roll>Every big step starts with good advice.</h2><div class="fade"><p class="mute">Buying, selling, building or planning ahead, talk to us first. We'll tell you where you stand and what comes next.</p>
+<div class="acts"><a class="btn" href="#" data-soon="This will open the firm's Calendly booking page">Book a free consultation</a><button class="btn ghost" id="openform" type="button" aria-haspopup="dialog">Contact us</button></div></div></div>
+<footer class="foot"><p>318B Painted Post Drive<br>Toronto, Ontario M1G 2M3<br><a href="https://www.google.com/maps/search/?api=1&query=318B+Painted+Post+Drive+Toronto+ON+M1G+2M3">Get directions</a></p>
+<p>Phone <a href="tel:+16473501497">647-350-1497</a><br>Fax 647-350-1498<br><a href="mailto:djay2justice@gmail.com">djay2justice@gmail.com</a></p>
+<p class="mute">D Shah Law Professional Corporation. General information only, not legal advice.<br><a href="privacy.html">Privacy policy</a></p></footer></div></section>
+</main>
+<style>
+#form{width:min(560px,calc(100% - 32px));max-height:calc(100% - 32px);border:0;border-radius:20px;padding:clamp(24px,4vw,40px);background:#fff;color:var(--lake);overflow:auto}
+#form[open]{animation:rise .45s var(--ease)}@keyframes rise{from{transform:translateY(30px);opacity:0}}
+#form .top{display:flex;justify-content:space-between;align-items:start;gap:16px;margin-bottom:20px}
+#form h3{font-size:30px;letter-spacing:-.02em}
+#form label{display:block;font-weight:500;margin:14px 0 6px}
+#form input:not([type=checkbox]),#form select,#form textarea{width:100%;min-height:50px;padding:12px 14px;border:1px solid #9fb3ba;border-radius:10px;font:16px "Hanken Grotesk",system-ui,sans-serif;color:var(--lake);background:#fff}
+#form textarea{min-height:120px;resize:vertical}
+#form input:focus,#form select:focus,#form textarea:focus{outline:3px solid #8ec5ff;outline-offset:1px;border-color:var(--lake)}
+#form .chk{display:flex;gap:12px;align-items:start;font-weight:400;font-size:15px;color:#4f5d6b;margin-top:18px}
+#form .chk input{width:22px;height:22px;margin-top:1px;flex:none;accent-color:#2a6db0}
+#form .btn{width:100%;margin-top:22px}
+#form .x{min-height:44px}
+#form .x:hover{background:var(--lake);border-color:var(--lake);color:#fff}
+#done{text-align:center;padding:20px 0}#done p{margin:10px 0 24px;color:#4f5d6b}
+</style>
+<dialog id="form" aria-labelledby="ft">
+<div class="top"><h3 id="ft">Send us a message</h3><button class="pill x" type="button" data-close>Close</button></div>
+<form id="msg" name="contact" method="POST" data-netlify="true" netlify-honeypot="company">
+<input type="hidden" name="form-name" value="contact"><p hidden><label>Leave empty<input name="company"></label></p>
+<label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required>
+<label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required>
+<label for="f-purpose">What can we help with?</label><select id="f-purpose" name="purpose" required><option value="">Choose one</option><option>Business law</option><option>Franchise law</option><option>Real estate</option><option>Other</option></select>
+<label for="f-msg">Message</label><textarea id="f-msg" name="message" required></textarea>
+<label class="chk"><input type="checkbox" name="understood" required><span>I understand that sending this message does not make me a client, and I won't include confidential details yet.</span></label>
+<button class="btn" type="submit">Send message</button></form>
+<div id="done" hidden><h3>Thanks, message received</h3><p>We'll reply by email soon.</p><button class="btn" type="button" data-close>Close</button></div>
+</dialog>
+<script>
+{
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window);
+const secs=all('section'),hd=$('header'),dots=$('.dots'),tick=$('#tick'),menu=$('#menu'),form=$('#form'),toast=$('#toast');
+const last=tick.children.length-1,show=i=>{tick.style.transform='translateY(-'+(i*100/(last+1))+'%)'};
+if(calm)show(last);
+else{
+  for(const h of all('[data-roll]')){
+    const words=h.textContent.trim().split(/\s+/);h.textContent='';
+    words.forEach((t,i)=>{const w=document.createElement('span'),n=document.createElement('span');
+      w.className='w';w.style.setProperty('--i',i);n.textContent=t;w.append(n);h.append(w,' ')});
+  }
+  secs.forEach(s=>s.classList.add('roll'));
+  const arrive=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('go');arrive.unobserve(e.target)}},{rootMargin:'0px 0px -25% 0px'});
+  requestAnimationFrame(()=>secs.forEach(s=>arrive.observe(s)));
+  let i=0;const t=setInterval(()=>{show(++i);if(i>=last)clearInterval(t)},1100);
+}
+if('IntersectionObserver' in window){
+  const tone=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)hd.classList.toggle('lt',e.target.classList.contains('light'))},{rootMargin:'-41px 0px -94% 0px'});
+  const here=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){dots.classList.toggle('lt',e.target.classList.contains('light'));
+    for(const a of dots.children)a.hash==='#'+e.target.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')}},{rootMargin:'-50% 0px -49% 0px'});
+  secs.forEach(s=>{tone.observe(s);here.observe(s)});
+}
+let tt;const say=m=>{toast.textContent=m;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),2600)};
+const pans=all('.pan a'),pick=p=>pans.forEach(q=>q.classList.toggle('on',q===p));
+const wide=matchMedia('(min-width:801px)');
+for(const p of pans){p.addEventListener('mouseenter',()=>pick(p));p.addEventListener('focus',()=>pick(p))}
+for(const p of pans)p.addEventListener('click',e=>{if(wide.matches&&!p.classList.contains('on')){e.preventDefault();pick(p)}});
+for(const a of all('[data-soon]'))a.addEventListener('click',e=>{e.preventDefault();say(a.dataset.soon)});
+$('#open').addEventListener('click',()=>menu.showModal());
+$('#close').addEventListener('click',()=>menu.close());
+menu.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||!a.hash)return;e.preventDefault();menu.close();$(a.hash).scrollIntoView()});
+$('#openform').addEventListener('click',()=>{$('#msg').hidden=false;$('#done').hidden=true;form.showModal()});
+for(const b of all('[data-close]'))b.addEventListener('click',()=>form.close());
+form.addEventListener('click',e=>{if(e.target===form)form.close()});
+$('#msg').addEventListener('submit',e=>{e.preventDefault();e.target.reset();e.target.hidden=true;$('#done').hidden=false});
+}
+</script></body></html>
