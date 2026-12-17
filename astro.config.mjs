@@ -9,5 +9,8 @@ export default defineConfig({
   site,
   trailingSlash: 'always',
   compressHTML: true,
+  // Never inline scripts or styles, so the CSP in netlify.toml can stay at 'self'.
+  build: { inlineStylesheets: 'never' },
+  vite: { build: { assetsInlineLimit: 0 } },
   integrations: [sitemap({ filter: (page) => !page.includes('/404') })],
 });
