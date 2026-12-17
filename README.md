@@ -4,7 +4,7 @@ Website for **D Shah Law Professional Corporation**, 318B Painted Post Drive, To
 The whole site is plain text files in this repo. An approved change goes live in a few minutes, with no
 server or database to look after.
 
-- **Live site:** _(add once the domain is connected)_
+- **Live site:** https://dshah-law-website.netlify.app (temporary, until the domain is connected)
 - **Need help?** Open this folder in Claude Code and describe the change.
 
 ## How it works
