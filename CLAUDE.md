@@ -22,8 +22,8 @@ in plain language.
   add sections or change colours, fonts or spacing unless asked.
 - **Always work on a branch and open a PR.** Never push to `main`. Every PR gets a Netlify deploy
   preview; a person approves and merges. Each merge to `main` uses Netlify credits, so group related changes into one PR.
-- **Check before opening a PR**: ask the person to run `npm run build` (type-checks, then builds),
-  and to look at the deploy preview. Do not run build, dev or preview commands yourself unless told to.
+- **Check before opening a PR**: ask the person to run `npm run dry-run` (type-checks, builds, checks for
+  inline code the CSP would block, then opens the site), and to look at the deploy preview. Do not run build, dev or preview commands yourself unless told to.
 - **Security headers**: the Content-Security-Policy in `netlify.toml` only allows the site's own files.
   Adding analytics, an embed (Calendly widget, map) or an outside font means adding its domain there.
 - **Never commit secrets.** The repo is public. No passwords, API keys, tokens or `.env` files.

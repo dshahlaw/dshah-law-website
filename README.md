@@ -45,6 +45,7 @@ Every change goes the same way: edit on a new branch, open a pull request, check
   and the Law Society rules (see `CLAUDE.md`).
 - **On github.com:** open the file, click the pencil, edit, then **Commit changes…** → **Create a new
   branch for this commit and start a pull request** → **Propose changes** → **Create pull request**.
+- **To see it on your computer first:** run `npm run dry-run` in this folder. It checks the site and opens it in your browser.
 
 | To change | Edit | Notes |
 | --- | --- | --- |
@@ -103,11 +104,12 @@ npm install \
 ```
 
 ```bash
-npm run build \
-  && npm run preview
+npm run dry-run
 ```
 
-`npm run build` runs `astro check` first, so type or schema errors fail the build.
+`npm run dry-run` builds the site (running `astro check` first, so type or schema errors fail), checks that
+no page has inline scripts or styles the security policy would block, then opens the built site in
+your browser. Netlify runs only `npm run build`.
 
 ```
 src/
