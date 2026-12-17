@@ -19,13 +19,7 @@ Please do not send confidential details through the website. Contacting us does 
 
 ## Cookies and analytics
 
-Our website may use cookies and similar tools, such as Google Analytics, to understand how visitors use the site and to improve it. These tools can record your device and browser type, your approximate location (to the city), the pages you visit, how long you stay and how you found us.
-
-We look at this information in aggregate, to see trends such as which pages are most read. We do not use it to identify you, and we do not sell it.
-
-- **Cookies** are small files your browser stores. Some remember your choices. Others count visits.
-- **Your choice.** You can block or delete cookies in your browser settings, and the site will still work. You can also stop Google Analytics from recording your visits with [Google's opt-out add-on](https://tools.google.com/dlpage/gaoptout).
-- **Google's practices** are explained in [how Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
+This website does not use analytics, advertising or tracking cookies. If you book a consultation, Calendly may use its own cookies on its booking page, under its own privacy policy.
 
 ## What we collect when we act for you
 
@@ -45,7 +39,7 @@ We collect only what we need for these purposes. We do not sell personal informa
 
 We share personal information only when your matter requires it, when you agree to it, or when the law requires or permits it. This can include other parties and their lawyers, courts and government offices, and professionals we work with on your file.
 
-We also use service providers to run our office and website, including our website host (Netlify), our booking tool (Calendly), our email provider and, where we use it, Google Analytics. Some of them store information outside Canada, where it may be subject to the laws of that country.
+We also use service providers to run our office and website, including our website host (Netlify), our booking tool (Calendly) and our email provider. Some of them store information outside Canada, where it may be subject to the laws of that country.
 
 ## How we protect it
 
