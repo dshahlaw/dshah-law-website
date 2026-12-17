@@ -1,0 +1,19 @@
+{
+  "firm": {
+    "name": "D Shah Law",
+    "legalName": "D Shah Law Professional Corporation",
+    "address": {
+      "street": "318B Painted Post Drive",
+      "city": "Toronto",
+      "province": "Ontario",
+      "provinceCode": "ON",
+      "postalCode": "M1G 2M3",
+      "country": "CA"
+    },
+    "phone": "647-350-1497",
+    "fax": "647-350-1498",
+    "email": "djay2justice@gmail.com",
+    "calendlyUrl": null,
+    "disclaimer": "General information only, not legal advice."
+  }
+}

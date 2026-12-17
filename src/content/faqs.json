@@ -1,0 +1,52 @@
+[
+  {
+    "id": "first-meeting",
+    "question": "What should I bring to a first meeting?",
+    "answer": "Government photo ID, any contracts or documents, and a short list of key dates.",
+    "homeOrder": 1
+  },
+  {
+    "id": "home-purchase-timing",
+    "question": "When should I call a lawyer about buying a home?",
+    "answer": "Before you sign the offer, if you can. We can review it before it becomes binding.",
+    "homeOrder": 2
+  },
+  {
+    "id": "franchise-timing",
+    "question": "I'm buying a franchise. When should I involve a lawyer?",
+    "answer": "Before you sign anything or pay a deposit. We review the disclosure document and franchise agreement with you.",
+    "homeOrder": 3
+  },
+  {
+    "id": "business-with-property",
+    "question": "What if the business I'm buying comes with a lease or property?",
+    "answer": "Treating a business purchase like a simple real estate closing is a dangerous mistake. A lease that doesn't transfer, or title that doesn't match the deal, can leave you owning a business with nowhere to run it. Our firm handles both the business and the real estate under one roof, so the purchase agreement, the lease or title, and the closing all line up. You get one team and one timeline, with nothing lost between two firms.",
+    "homeOrder": 4
+  },
+  {
+    "id": "business-with-property-short",
+    "question": "What if the business I'm buying comes with a lease or property?",
+    "answer": "Treating it like a simple real estate closing is a dangerous mistake. Our firm handles the business and the real estate under one roof, so the agreement, the lease or title and the closing all line up."
+  },
+  {
+    "id": "selling-business-or-franchise",
+    "question": "Can you help me sell my business or franchise?",
+    "answer": "Yes. We act for sellers as well as buyers, from the first offer to closing.",
+    "homeOrder": 5
+  },
+  {
+    "id": "selling-franchise",
+    "question": "Can you help me sell my franchise?",
+    "answer": "Yes. We act for sellers as well as buyers, from the first offer to closing."
+  },
+  {
+    "id": "shares-or-assets",
+    "question": "Should I buy the shares or the assets of a business?",
+    "answer": "It depends on taxes, liabilities and what the seller will agree to. We walk you through the trade-offs before you make an offer."
+  },
+  {
+    "id": "shareholder-agreement",
+    "question": "Do I need a shareholder agreement with family or friends?",
+    "answer": "Yes, ideally before you start. It sets out what happens if someone wants out, falls ill or disagrees, while everyone still gets along."
+  }
+]
