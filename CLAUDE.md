@@ -20,8 +20,13 @@ in plain language.
 ## Rules
 - **Keep the design.** The approved mockups are in `design/mockups/`. Match them; don't restyle,
   add sections or change colours, fonts or spacing unless asked.
-- **Always work on a branch and open a PR.** Never push to `main`. Every PR gets a Netlify deploy
-  preview; a person approves and merges. Each merge to `main` uses Netlify credits, so group related changes into one PR.
+- **Always work on a branch and open a PR.** `main` is protected: it needs a PR, 1 approval and a
+  passing Netlify deploy preview, and PRs are squash-merged. Each merge uses Netlify credits, so group
+  related changes into one PR.
+- **Keep docs up to date.** If a change affects how something works, who owns what or where content
+  lives, update `README.md`, `docs/` and this file in the same PR.
+- **Running to-do list**: `docs/todo.md`. Add open items as they come up and tick them off in the PR
+  that finishes them. It is public: no private details, just what's left to do.
 - **Check before opening a PR**: ask the person to run `npm run dry-run` (type-checks, builds, checks for
   inline code the CSP would block, then opens the site), and to look at the deploy preview. Do not run build, dev or preview commands yourself unless told to.
 - **Security headers**: the Content-Security-Policy in `netlify.toml` only allows the site's own files.
