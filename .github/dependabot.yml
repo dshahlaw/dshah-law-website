@@ -1,0 +1,10 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    # One PR a month for everything, since each merge costs Netlify credits.
+    groups:
+      all:
+        patterns: ["*"]
