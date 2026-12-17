@@ -1,0 +1,11 @@
+---
+interface Props {
+  tone: 'stone' | 'ink';
+  link: { href: string; label: string };
+}
+const { tone, link } = Astro.props;
+---
+
+<header class={tone === 'ink' ? 'ink' : undefined}>
+  <b><a href="/">D Shah Law</a></b><a class="pill fill" href="/#contact">Get in touch</a><a class="pill" href={link.href}>{link.label}</a>
+</header>

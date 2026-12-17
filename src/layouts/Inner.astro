@@ -1,0 +1,33 @@
+---
+import '../styles/inner.css';
+import Base from './Base.astro';
+import Header from '../components/Header.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { getSite } from '../lib/site';
+
+interface Props {
+  title: string;
+  description: string;
+  tone?: 'stone' | 'ink';
+  link?: { href: string; label: string };
+  /** 'cta' ends the page with the booking band; 'plain' with a one-line footer. */
+  footer?: 'cta' | 'plain';
+}
+
+const { title, description, tone = 'stone', link = { href: '/', label: 'Home' }, footer = 'cta' } = Astro.props;
+const site = await getSite();
+---
+
+<Base title={title} description={description}>
+  <Header tone={tone} link={link} />
+  <slot />
+  {footer === 'cta' ? (
+    <CtaBand site={site} />
+  ) : (
+    <footer class="band plain-foot"><div class="in">{site.legalName}. {site.oneLine} · {site.phone}. {site.disclaimer}</div></footer>
+  )}
+</Base>
+
+<style is:global>
+  .plain-foot{background:var(--ink);color:#bccbda;font-size:15px;padding-block:28px}
+</style>

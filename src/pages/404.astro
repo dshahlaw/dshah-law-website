@@ -1,0 +1,14 @@
+---
+import Inner from '../layouts/Inner.astro';
+---
+
+<Inner title="Page not found, D Shah Law" description="This page could not be found.">
+  <main>
+    <section class="band nf"><div class="in"><a class="back" href="/">← Back to home</a><h1>We couldn't find that page.</h1><p>It may have moved. Try our <a href="/#services">practice areas</a>, <a href="/team/">our lawyers</a> or <a href="/#contact">contact us</a>.</p></div></section>
+  </main>
+</Inner>
+
+<style is:global>
+  .nf h1{font-size:clamp(40px,7vw,88px);font-weight:500;letter-spacing:-.03em;line-height:1.05;max-width:14ch}
+  .nf p{margin-top:20px;max-width:44ch;font-size:19px;color:var(--mute)}
+</style>

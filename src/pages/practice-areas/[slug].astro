@@ -1,0 +1,54 @@
+---
+import type { GetStaticPaths, InferGetStaticPropsType } from 'astro';
+import { getCollection, getEntries } from 'astro:content';
+import Inner from '../../layouts/Inner.astro';
+import { getSite } from '../../lib/site';
+
+export const getStaticPaths = (async () => {
+  const areas = await getCollection('practice-areas');
+  return areas.map((area) => ({ params: { slug: area.id }, props: { area } }));
+}) satisfies GetStaticPaths;
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { area } = Astro.props;
+const { title, description, lead, services, callout, steps } = area.data;
+const faqs = await getEntries(area.data.faqs);
+const site = await getSite();
+---
+
+<Inner title={`${title}, D Shah Law`} description={description} tone="ink" link={{ href: '/#services', label: 'All services' }}>
+  <main>
+    <section class="band hero"><div class="in"><a class="back" href="/#services">← All services</a><h1>{title}</h1><p class="lead">{lead}</p><a class="btn" href={site.bookHref}>Book a free consultation</a></div></section>
+    <section class="band"><div class="in"><h2 class="sec">What we help with</h2><div class="cards">{services.map((s) => <div><h3>{s.title}</h3><p>{s.text}</p></div>)}</div></div></section>
+    {callout && <section class="band flush"><div class="in call"><h2>{callout.title}</h2><p>{callout.text}</p></div></section>}
+    {steps && (
+      <section class="band flush"><div class="in"><h2 class="sec">{steps.heading}</h2><ol class="steps">{steps.items.map((s) => <li><h3>{s.title}</h3><p>{s.text}</p></li>)}</ol></div></section>
+    )}
+    {faqs.length > 0 && (
+      <section class="band flush"><div class="in"><h2 class="sec">Common questions</h2>{faqs.map((f) => <details><summary>{f.data.question}</summary><p>{f.data.answer}</p></details>)}</div></section>
+    )}
+  </main>
+</Inner>
+
+<style is:global>
+  .flush{padding-top:0}
+  .hero{background:var(--ink);color:#fff;padding-top:clamp(28px,5vw,64px)}
+  .hero h1{font-size:clamp(44px,8vw,104px);font-weight:500;letter-spacing:-.035em;line-height:1.02}
+  .hero .lead{margin:22px 0 32px;max-width:40ch;font-size:clamp(19px,2vw,23px);color:#dbe8f5;line-height:1.45}
+  .hero .back{color:#8ec5ff}
+  h2.sec{font-size:clamp(30px,4vw,48px);font-weight:500;letter-spacing:-.02em;line-height:1.1;margin-bottom:clamp(24px,3vw,40px)}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+  .cards div{background:#f6f3ee;border:1px solid var(--line);border-radius:18px;padding:24px 24px 26px}
+  .cards h3{font-size:21px;font-weight:500;line-height:1.25;margin-bottom:8px}.cards p{color:var(--mute);font-size:16px}
+  .call{background:var(--blue);color:#fff;border-radius:22px;padding:clamp(28px,4vw,52px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,56px);align-items:center}
+  .call h2{font-size:clamp(28px,3.4vw,42px);font-weight:500;letter-spacing:-.02em;line-height:1.1}.call p{color:#e6f0fa;font-size:18px}
+  .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.5vw,32px);list-style:none;margin:0;padding:0}
+  .steps li{border-top:3px solid var(--blue);padding-top:16px}.steps h3{font-size:20px;font-weight:500;margin-bottom:6px}.steps p{color:var(--mute);font-size:16px}
+  details{border-top:1px solid var(--line);max-width:860px}details:last-of-type{border-bottom:1px solid var(--line)}
+  summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;padding:18px 0;font-size:19px;font-weight:500}
+  summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:26px;line-height:1;color:var(--blue);transition:transform .3s}
+  details[open] summary::after{transform:rotate(45deg)}details p{padding-bottom:20px;max-width:68ch;color:var(--mute)}
+  @media(max-width:860px){.call{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>

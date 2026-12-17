@@ -1,0 +1,30 @@
+---
+import { getEntry, render } from 'astro:content';
+import Inner from '../layouts/Inner.astro';
+
+const page = await getEntry('pages', 'privacy');
+if (!page) throw new Error('Missing src/content/pages/privacy.md');
+const { Content } = await render(page);
+---
+
+<Inner title={`${page.data.title}, D Shah Law`} description={page.data.description} footer="plain">
+  <main class="band">
+    <article class="in doc">
+      <a class="back" href="/">← Back to home</a>
+      <h1>{page.data.title}</h1>
+      <p class="lead">{page.data.lead}</p>
+      <Content />
+      <p class="date">Last updated: {page.data.updated}</p>
+    </article>
+  </main>
+</Inner>
+
+<style is:global>
+  .doc{max-width:760px}
+  .doc h1{font-size:clamp(40px,6vw,72px);font-weight:500;letter-spacing:-.03em;line-height:1.05}
+  .doc .lead{margin-top:18px;font-size:19px;color:var(--mute)}
+  .doc h2{font-size:24px;font-weight:500;letter-spacing:-.01em;margin:44px 0 10px;padding-top:24px;border-top:1px solid var(--line)}
+  .doc p+p,.doc p+ul,.doc ul+p{margin-top:12px}
+  .doc ul{margin:12px 0 0;padding-left:1.2em}.doc li+li{margin-top:6px}
+  .doc .date{margin-top:44px;font-size:15px;color:var(--mute)}
+</style>
