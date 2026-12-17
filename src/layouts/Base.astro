@@ -3,6 +3,8 @@ import '@fontsource/hanken-grotesk/400.css';
 import '@fontsource/hanken-grotesk/500.css';
 import '@fontsource/hanken-grotesk/600.css';
 import { getSite } from '../lib/site';
+import font400 from '@fontsource/hanken-grotesk/files/hanken-grotesk-latin-400-normal.woff2?url';
+import font500 from '@fontsource/hanken-grotesk/files/hanken-grotesk-latin-500-normal.woff2?url';
 
 interface Props {
   title: string;
@@ -20,6 +22,8 @@ const canonical = new URL(Astro.url.pathname, import.meta.env.SITE).href;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="preload" href={font400} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={font500} as="font" type="font/woff2" crossorigin />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
